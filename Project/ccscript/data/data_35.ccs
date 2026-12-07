@@ -123,8 +123,8 @@ l_0xc7c39b:
 	party_unfreeze
 
 	// Hide all party members except Ness
-	hide_char(2) hide_char(3) hide_char(4)
-	sprite2_spawn(2,903,1) sprite2_spawn(3,904,1) sprite2_spawn(4,905,1)
+	hide_char(1) hide_char(2) hide_char(3) hide_char(4)
+	sprite2_spawn(1,897,1) sprite2_spawn(2,903,1) sprite2_spawn(3,904,1) sprite2_spawn(4,905,1)
 
 	// Start Lumine Hall wall text
 	pause(120)
@@ -136,7 +136,7 @@ l_0xc7c39b:
 	pause(120)
 
 	restore_camera
-	sprite2_delete(2,6) sprite2_delete(3,6) sprite2_delete(4,6)
+	sprite2_delete(1,6) sprite2_delete(2,6) sprite2_delete(3,6) sprite2_delete(4,6)
 	show_party(1)
 	sprite2_delete(440,6)	// Destroy our camera entity
 

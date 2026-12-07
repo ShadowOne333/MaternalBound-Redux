@@ -478,7 +478,7 @@ l_0xc6ee94:
 	"  He's stuffed!)" end
 
 l_0xc6eeb4:
-	cc_open_letterbox
+	//cc_open_letterbox
 	title_paula(1)
 	get_char_at_pos(1) rtoarg
 	"@...{name(0)}!" next
@@ -489,7 +489,7 @@ l_0xc6eeb4:
 	"@Mr. Monotoly isn't really a bad person." next
 	"@Take some time to listen to him." wait
 	set(FLG_TEMP_9)	// 10
-	cc_close_letterbox
+	//cc_close_letterbox
 	eob
 
 l_0xc6ef24:

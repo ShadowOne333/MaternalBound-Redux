@@ -785,7 +785,7 @@ l_0xc7a959:
 
 l_0xc7ab3f:
 	goto_if_flag(FLG_PHOTO_SATURN, data_55.l_0xc9992f)	// 0x01FE, 510
-	cc_open_letterbox
+	cc_open_smallletterbox	//cc_open_letterbox
 	call(data_36.l_0xc7dd74)
 	music(88)
 	pause(180) pause(60)
@@ -841,7 +841,7 @@ l_0xc7ac42:
 	music_effect(3)	// Fade out
 	pause(60)
 	music_resume
-	cc_close_letterbox
+	cc_close_smallletterbox	//cc_close_letterbox
 	eob
 
 // Orange & Apple Kids phone calls
@@ -1897,7 +1897,8 @@ l_0xc7c0c0:
 	goto_if_flag(FLG_POWR_RAIN, l_0xc7c129)	// 0x00B8, 184
 
 	window_open(1)
-	"@{name(1)} caught a whiff of {stat(4)}, but just for a second." promptw
+	"@{name(1)} caught a whiff of" linebreak
+	"  {stat(4)}, but just for a second." promptw
 	pause(60) linebreak
 	"@{name(1)}'s Sound Stone recorded the melody of the Rainy Circle." wait
 

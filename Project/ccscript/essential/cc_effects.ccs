@@ -88,7 +88,7 @@ ellipse_table: {
 
 	EllipseEntry(80, 128, 112, 0, 0, 0, 0, 180, 180, 3, 3)                 // 1 - opening (ending scene)
 	EllipseEntry(80, 128, 112, 24000, 24000, 0, 0, -180, -180, -3, -3)     // 2 - closing (ending scene)
-	
+
 	// modify the above or add more entries.
 }
 
@@ -139,16 +139,16 @@ doEllipse: {
 	TAX
 	LDA_a(D_cc_argv_0)
 	AND_i(0xFF)
-	
+
 	JSL(loadEllipse)
-	
+
 	_loop:
 	JSL(0xC4A7B0)
 	JSL(0xC1004E)
 	LDA_a(0xAEC2)
 	AND_i(0xFF)
 	BNE_a(_loop)
-	
+
 	RTL
 }
 
@@ -208,15 +208,15 @@ doFadeIn: {
 	LDA_a(D_cc_argv_0)
 	AND_i(0xFF)
 	TAX
-	
+
 	LDA_i(1)
 	JSL(0xC0886C)
-	
+
 	_loop:
 	LDA_a(0x0028)
 	AND_i(0xFF)
 	BNE_a(_loop)
-	
+
 	RTL
 }
 
@@ -232,15 +232,15 @@ doFadeOut: {
 	LDA_a(D_cc_argv_0)
 	AND_i(0xFF)
 	TAX
-	
+
 	LDA_i(1)
 	JSL(0xC0887A)
-	
+
 	_loop:
 	LDA_a(0x0028)
 	AND_i(0xFF)
 	BNE_a(_loop)
-	
+
 	RTL
 }
 
@@ -262,7 +262,7 @@ setBrightness: {
 	TAX
 	LDA_a(D_cc_argv_0)
 	AND_i(0xFF)
-	
+
 	SEC
 	SBC_i(32)
 	CMP_i(100)
@@ -273,14 +273,14 @@ setBrightness: {
 	TXA
 	ORA_i(0x80)
 	BRA_a(_colorMath)
-	
+
 	_brighten:
 	TAY
 	TXA
-	
+
 	_colorMath:
 	TYX
-	
+
 	// A: mask, X: brightness.
 	SEP(0x20)
 	STA_al(0x002131) // CGADSUB
@@ -290,7 +290,7 @@ setBrightness: {
 	ORA_8(0xE0)
 	STA_al(0x002132)
 	REP(0x20)
-	
+
 	RTL
 }
 
@@ -311,32 +311,66 @@ doLetterbox: {
 	STA_a(0xADAE)
 	LDA_i(4)	// Enable layer 3 inside letterboxed region
 	STA_a(0xADB0)
-	
+
 	LDA_i(0)
 	LDY_i(224)
-	
+
 _loop:
 	PHA
 	PHY
-	
+
 	STA_a(0xADB2)
 	STY_a(0xADB4)
-	
+
 	JSL(0xC2D0AC)	// Build letterbox HDMA table
-	
+
 	LDA_i(2)
 	JSL(0xC429E8)	// Start latterbox HDMA on channel 2
-	
+
 	JSL(0xC08756)
-	
+
 	PLY
 	PLA
-	
+
 	DEY DEY DEY
 	INC INC INC
 	CMP_i(40)
 	BCC_a(_loop)
-	
+
+	RTL
+}
+
+openSmallLetterbox: {
+	LDA_i(23)	// Enable sprites, layer 1, layer 2, layer 3 outside letterboxed region
+	STA_a(0xADAE)
+	LDA_i(4)	// Enable layer 3 inside letterboxed region
+	STA_a(0xADB0)
+
+	LDA_i(0)
+	LDY_i(224)
+
+_loop:
+	PHA
+	PHY
+
+	STA_a(0xADB2)
+	STY_a(0xADB4)
+
+	JSL(0xC2D0AC)	// Build letterbox HDMA table
+
+	LDA_i(2)
+	JSL(0xC429E8)	// Start latterbox HDMA on channel 2
+
+	JSL(0xC08756)
+
+	PLY
+	PLA
+
+	DEY DEY DEY
+	INC INC INC
+	CMP_i(32)
+	BCC_a(_loop)
+
 	RTL
 }
 
@@ -369,42 +403,80 @@ closeLetterbox: {
 	STA_a(0xADAE)
 	LDA_i(4)
 	STA_a(0xADB0)
-	
+
 	LDA_i(39)
 	LDY_i(185)
-	
+
 _loop:
 	PHA
 	PHY
-	
+
 	STA_a(0xADB2)
 	STY_a(0xADB4)
-	
+
 	JSL(0xC2D0AC)
-	
+
 	LDA_i(2)
 	JSL(0xC429E8)
-	
+
 	JSL(0xC08756)
-	
+
 	PLY
 	PLA
-	
+
 	INY INY INY
 	DEC DEC DEC
 	CMP_i(0)
 	BNE_a(_loop)
-	
+
 	LDA_i(2)
 	JSL(0xC0AE34)	// Disable HDMA channel 2
-	
+
+	RTL
+}
+
+closeSmallLetterbox: {
+	LDA_i(23)
+	STA_a(0xADAE)
+	LDA_i(4)
+	STA_a(0xADB0)
+
+	LDA_i(33)
+	LDY_i(192)
+
+_loop:
+	PHA
+	PHY
+
+	STA_a(0xADB2)
+	STY_a(0xADB4)
+
+	JSL(0xC2D0AC)
+
+	LDA_i(2)
+	JSL(0xC429E8)
+
+	JSL(0xC08756)
+
+	PLY
+	PLA
+
+	INY INY INY
+	DEC DEC DEC
+	CMP_i(0)
+	BNE_a(_loop)
+
+	LDA_i(2)
+	JSL(0xC0AE34)	// Disable HDMA channel 2
+
 	RTL
 }
 
 command cc_open_letterbox cc_asmcall(doLetterbox, RET_NONE)
+command cc_open_smallletterbox cc_asmcall(openSmallLetterbox, RET_NONE)
 command cc_instant_letterbox cc_asmcall(instantLetterbox, RET_NONE)
 command cc_close_letterbox cc_asmcall(closeLetterbox, RET_NONE)
-
+command cc_close_smallletterbox cc_asmcall(closeSmallLetterbox, RET_NONE)
 
 
 musicChangesOff: {
@@ -427,7 +499,7 @@ command cc_enable_music_changes cc_asmcall(musicChangesOn, RET_NONE)
 
 command register_startup_pointer(address) {
 	ROM[0xC0B801] = JSL(_runText)
-	
+
 	_runText:
 	JSL(0xC0886C)
 	MText(address)
@@ -449,42 +521,42 @@ ROM[0xC1BE42] = JSL(ellipseFadeIn)
 
 ellipseFadeIn: {
 	JSL(0xC06B21)
-	
+
 	LDA_a(0xAEC8)
 	PHA
-	
+
 	LDA_a(0xAEEF)
 	AND_i(0xFF)
 	BEQ_a(_end)
-	
+
 	LDY_i(23)
 	JSL(0xC09032)
-	
+
 	PHA
-	
+
 	LDA_i(0)
 	TAX
 	JSL(0xC4A67E)
-	
+
 	PLA
-	
+
 	CLC
 	ADC_i({short[0] ellipse_table})
 	STA_a(0xAECC)
 	LDA_i({short[1] ellipse_table})
 	STA_a(0xAECE)
-	
+
 	JSL(0xC4A7B0)
-	
+
 	_end:
 	PLA
 	STA_a(0xAEC8)
-	
+
 	LDA_i(1)
 	TAX
 	JSL(0xC0886C)
 	LDX_i(0)
-	
+
 	_tinyWait:
 	PHX
 	JSL(0xC08756)
