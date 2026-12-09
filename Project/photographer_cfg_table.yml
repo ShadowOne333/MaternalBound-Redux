@@ -439,8 +439,8 @@
   - 0
   - 0
   - 0
-7:
-  Event Flag: 0x2c1
+7:	# Brick Road dungeon in Winters
+  Event Flag: 0x2c1	# 705
   Unknown A:
   - 195
   - 0
@@ -452,7 +452,7 @@
   - 85
   - 197
   - 0
-  - 194
+  - 193	# 194
   - 1
   - 197
   - 0
@@ -628,8 +628,8 @@
   - 0
   - 0
   - 0
-10:
-  Event Flag: 0x2c4
+10:	# Saturn Valley
+  Event Flag: 0x2c4	# 708
   Unknown A:
   - 70
   - 0
@@ -641,7 +641,7 @@
   - 85
   - 72
   - 0
-  - 161
+  - 158	# 0x03A1, 929 -> 161
   - 3
   - 70
   - 0
@@ -754,7 +754,7 @@
   - 0
   - 0
   - 0
-12:
+12:	# Black Sesame seed in the Desert
   Event Flag: 0x2c6
   Unknown A:
   - 255
@@ -767,7 +767,7 @@
   - 85
   - 254
   - 0
-  - 103
+  - 102	# 103
   - 4
   - 253
   - 0
@@ -943,8 +943,8 @@
   - 0
   - 0
   - 0
-15:
-  Event Flag: 0x2c9
+15:	# Outside Fourside Dinosaur Museum
+  Event Flag: 0x2c9	# 713
   Unknown A:
   - 143
   - 1
@@ -956,7 +956,7 @@
   - 85
   - 155
   - 1
-  - 35
+  - 34	# 0x223, 547 -> 35
   - 2
   - 148
   - 1
@@ -1069,8 +1069,8 @@
   - 0
   - 0
   - 0
-17:
-  Event Flag: 0x2cb
+17:	# Monotoli building
+  Event Flag: 0x2cb	# 715
   Unknown A:
   - 192
   - 1
@@ -1080,9 +1080,9 @@
   Unknown D:
   - 8
   - 85
-  - 184
+  - 185	# 184
   - 1
-  - 248
+  - 247	# 248
   - 1
   - 191
   - 1
@@ -1133,7 +1133,7 @@
   - 0
   - 0
 18:
-  Event Flag: 0x2cc
+  Event Flag: 0x2cc	# 716
   Unknown A:
   - 54
   - 2
@@ -1510,8 +1510,8 @@
   - 0
   - 0
   - 0
-24:
-  Event Flag: 0x2d2
+24:	# Summers beach
+  Event Flag: 0x2d2	# 722
   Unknown A:
   - 248
   - 2
@@ -1521,9 +1521,9 @@
   Unknown D:
   - 48
   - 85
-  - 245
+  - 247	# 245
   - 2
-  - 124
+  - 122	# 124
   - 1
   - 247
   - 2
@@ -1573,8 +1573,8 @@
   - 0
   - 0
   - 0
-25:
-  Event Flag: 0x2d3
+25:	# Summers Docks
+  Event Flag: 0x2d3	# 723
   Unknown A:
   - 100
   - 3
@@ -1586,7 +1586,7 @@
   - 85
   - 98
   - 3
-  - 115
+  - 111	# 0x173, 371 -> 115
   - 1
   - 98
   - 3
@@ -1699,8 +1699,8 @@
   - 0
   - 0
   - 0
-27:
-  Event Flag: 0x2d5
+27:	# Scaraba pyramid
+  Event Flag: 0x2d5	# 725
   Unknown A:
   - 224
   - 0
@@ -1762,8 +1762,8 @@
   - 0
   - 0
   - 0
-28:
-  Event Flag: 0x2d6
+28:	# South Scaraba desert (Oasis)
+  Event Flag: 0x2d6	# 726
   Unknown A:
   - 160
   - 0
@@ -1773,9 +1773,9 @@
   Unknown D:
   - 48
   - 85
-  - 165
+  - 162	# 165
   - 0
-  - 165
+  - 162	# 0x223, 547 -> 165
   - 2
   - 164
   - 0

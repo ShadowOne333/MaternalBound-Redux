@@ -783,10 +783,11 @@ l_0xc7a959:
 	//cc_close_letterbox
 	eob
 
+// Photo guy call
 l_0xc7ab3f:
 	goto_if_flag(FLG_PHOTO_SATURN, data_55.l_0xc9992f)	// 0x01FE, 510
-	cc_open_smallletterbox	//cc_open_letterbox
-	call(data_36.l_0xc7dd74)
+	cc_open_letterbox		//cc_open_small_letterbox
+	call(data_36.l_0xc7dd74)	// Stop music
 	music(88)
 	pause(180) pause(60)
 	sprite2_spawn(143,448,1)	// 0x008F, 0x01C0, 0x01
@@ -841,7 +842,7 @@ l_0xc7ac42:
 	music_effect(3)	// Fade out
 	pause(60)
 	music_resume
-	cc_close_smallletterbox	//cc_close_letterbox
+	cc_close_letterbox	//cc_close_small_letterbox
 	eob
 
 // Orange & Apple Kids phone calls

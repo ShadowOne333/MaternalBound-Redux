@@ -566,6 +566,7 @@ l_0xc7ee4f:
 	"  Boing!" wait
 	font_normal
 	window_closeall
+	cc_close_letterbox
 	goto_if_flag(FLG_TLPT_DKFD, data_55.l_0xc9992f)	// 0x00DC, 220
 	call(data_36.l_0xc7dd74)
 	music(92)

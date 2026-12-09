@@ -368,7 +368,7 @@ _loop:
 
 	DEY DEY DEY
 	INC INC INC
-	CMP_i(32)
+	CMP_i(24)
 	BCC_a(_loop)
 
 	RTL
@@ -441,8 +441,8 @@ closeSmallLetterbox: {
 	LDA_i(4)
 	STA_a(0xADB0)
 
-	LDA_i(33)
-	LDY_i(192)
+	LDA_i(24)
+	LDY_i(200)
 
 _loop:
 	PHA
@@ -473,10 +473,10 @@ _loop:
 }
 
 command cc_open_letterbox cc_asmcall(doLetterbox, RET_NONE)
-command cc_open_smallletterbox cc_asmcall(openSmallLetterbox, RET_NONE)
+command cc_open_small_letterbox cc_asmcall(openSmallLetterbox, RET_NONE)
 command cc_instant_letterbox cc_asmcall(instantLetterbox, RET_NONE)
 command cc_close_letterbox cc_asmcall(closeLetterbox, RET_NONE)
-command cc_close_smallletterbox cc_asmcall(closeSmallLetterbox, RET_NONE)
+command cc_close_small_letterbox cc_asmcall(closeSmallLetterbox, RET_NONE)
 
 
 musicChangesOff: {
