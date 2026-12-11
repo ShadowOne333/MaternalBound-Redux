@@ -189,7 +189,8 @@ l_0xc75929:
 	sound(SND_PHONEPICKUP)	// 11
 	eob
 
-l_0xc75936:
+l_0xc75936:	// Dad's first phone call before going out of the house with Porky
+	cc_open_letterbox
 	// Stat 8 = Ness' name
 	"@{stat(8)} answered the phone." next
 	sound(SND_PHONEPICKUP)	// 11
@@ -223,6 +224,7 @@ l_0xc75936:
 	deposit(30)	// 0x1E
 	save
 	set_respawn_point(1)
+	cc_close_letterbox
 	eob
 
 l_0xc75b0f:
