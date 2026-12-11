@@ -465,21 +465,22 @@ l_0xc9b268:
 	eob
 
 l_0xc9b270:	// Flashback scene prep
-	cc_open_letterbox
+	// Already opened by the time whichever is the last melody is recorded
+	//cc_open_letterbox
 
 	unset(FLG_PAULA_KI)
 	unset(FLG_JEFF_KI)
 	unset(FLG_POO_KI)
 	set(FLG_POWR_ALL)	// 384, All Sound Stone melodies
-	OSS_off	// event(6)
+	OSS_off			// event(6)
 	party_remove(2)
 	party_remove(3)
 	party_remove(4)
 	call(data_24.l_0xc69082)
 	set(FLG_SYS_MONSTER_OFF)	// 11
 	call(data_36.l_0xc7de60)
-	OSS_on	// event(5)
-	music_effect(3)	// Fade out
+	OSS_on			// event(5)
+	music_effect(3)		// Fade out
 	sprite2_spawn(106,633,1)	// 0x006A, 0x0279, 01
 	wait_movement
 	// hide_party command does 1F EB FF 06 instead of 1F EB FF 01
