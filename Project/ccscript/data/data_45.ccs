@@ -540,9 +540,12 @@ l_0xc8b82d:
 l_0xc8b82e:
 	"@What?" pause(20)
 	"  You have no money?!" next
-	"@Come back after you make some money." end
+	"@Come back after you make some money." wait
+	cc_close_letterbox
+	eob
 
 l_0xc8b851:
+	cc_open_letterbox
 	"@Compared to the olden days, this boat ride is like being on a luxury liner." next
 	"@Do you want another ride?" next
 	"@I'll give you a ride if you want, since you destroyed the Kraken." next
@@ -564,7 +567,9 @@ l_0xc8b8d5:
 	"@I want to be in this comfort zone at any time, all the time or at no time." next
 	"@My id is telling me..."
 	goto_if_flag(FLG_SUMS_MASSAGE_APPEAR, l_0xc8b9c4)	// 0x3D, 61
-	end
+	wait
+	cc_close_letterbox
+	eob
 
 l_0xc8b9c4:
 	next
