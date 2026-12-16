@@ -496,7 +496,9 @@ l_0xc83c1e:
 
 l_0xc83c2d:
 	"@Give me somethin' that makes me really happy!" next
-	"@And do it in a nice way!" end
+	"@And do it in a nice way!" wait
+	cc_close_letterbox
+	eob
 
 l_0xc83c5d:
 	"@Don't you feel better since you had the chance to talk with your friend?" next

@@ -558,7 +558,9 @@ l_0xc807ac:
 	goto(l_0xc805ba)
 
 l_0xc807ba:
-	end
+	wait
+	cc_close_letterbox
+	eob
 
 msjones_reassure_nessdead:
 	"@Isn't {name(1)} with you?" next

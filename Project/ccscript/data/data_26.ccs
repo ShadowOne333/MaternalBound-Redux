@@ -518,7 +518,9 @@ l_0xc6d6a1:
 	eob
 
 l_0xc6d702:
-	"girl." end
+	"girl." wait
+	cc_close_letterbox
+	eob
 
 l_0xc6d707:
 	cc_open_letterbox
