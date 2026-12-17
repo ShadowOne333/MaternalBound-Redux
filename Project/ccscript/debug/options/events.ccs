@@ -691,7 +691,7 @@ l_0xc5a1ae:
 	eob
 
 l_0xc5a1cd:
-	diam "Scaraba Hotel." wait linebreak
+	diam "Scarabia Hotel." wait linebreak
 	window_closeall
 	counter(60)
 	call(l_0xc5a4ec)

@@ -599,13 +599,13 @@ l_0xc8082a:
 	eob
 
 no_ness:
-	get_char_at_pos(1)	// 0x01
-	rtoarg
+	get_char_at_pos(1) rtoarg	// 0x01
 	"@Well, here you are." pause(15) next
 	"@I'll make some {stat(4)}," pause(20) linebreak
 	"  please give it to {name(1)} when you see him." promptw
 	call(data_49.l_0xc915d6)
 	call(data_49.l_0xc91582)
+	cc_close_letterbox
 	eob
 
 l_0xc8087a:
@@ -613,11 +613,12 @@ l_0xc8087a:
 	result_is(1)
 	goto_if_false(no_ness)
 
-	get_char_at_pos(1) rtoarg
+	get_char_at_pos(1) rtoarg	// 0x01
 	"@Well, here you are,| {name(1)}." next
 	"@I'll make you some {stat(4)},/ even though I'm not a very good cook." promptw
 	call(data_49.l_0xc915d6)
 	call(data_49.l_0xc91582)
+	cc_close_letterbox
 	eob
 
 l_0xc808bd:
