@@ -256,6 +256,7 @@ l_0xc57ad9:
 	"@I don't know how, but my homemade dungeon helped you out." next
 	"@I'm glad." wait
 	window_closeall
+	cc_close_letterbox
 	eob
 
 l_0xc57b04:

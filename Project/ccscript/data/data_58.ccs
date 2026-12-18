@@ -1271,7 +1271,7 @@ l_0xc9dc08:
 l_0xc9dc0e:
 	"@Drink." wait
 	window_closeall
-	goto_if_flag(FLG_TLPT_DKFD, data_55.l_0xc9992f)	// 0x00DC
+	goto_if_flag(FLG_TLPT_DKFD, _skip_tea_scene)	// 0x00DC
 	call(data_36.l_0xc7dd74)
 	music(92)
 	event(2)	// Start Tenda Village Tea scene
@@ -1279,5 +1279,7 @@ l_0xc9dc0e:
 	// After the tea scene is done
 	cc_instant_letterbox
 	pause(10)
+
+_skip_tea_scene:
 	cc_close_letterbox
 	eob

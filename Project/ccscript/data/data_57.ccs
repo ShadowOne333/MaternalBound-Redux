@@ -107,9 +107,11 @@ l_0xc9ae2c:	// Winters tent exit palette change and leaf sprites
 	sprite2_spawn(367,496,1)	// 0x016F, 0x01F0, 0x01
 	sprite2_spawn(367,496,1)	// 0x016F, 0x01F0, 0x01
 	sprite2_spawn(367,496,1)	// 0x016F, 0x01F0, 0x01
-	goto_if_flag(FLG_WINS_DAYBREAK, data_55.l_0xc9992f)	// 0x011F, 287
+	goto_if_flag(FLG_WINS_DAYBREAK, _skip_daybreak)	// 0x011F, 287
 	fade_map_palette(13,0,120)	// 0x0D, 0x00, 0x78
 	set(FLG_WINS_DAYBREAK)	// 287
+
+_skip_daybreak:
 	cc_close_letterbox
 	eob
 

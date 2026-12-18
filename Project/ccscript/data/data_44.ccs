@@ -811,12 +811,12 @@ l_0xc89566:
 
 // Paula kidnap at Fourside Dept. Store
 l_0xc89580:
-	cc_open_letterbox
-	unset(FLG_PAULA_KI)	// Key items party flag
 	counter(2)
 	call(data_36.l_0xc7dc7f)
 	goto_if_true(l_0xc8955a)
 
+	cc_open_letterbox
+	unset(FLG_PAULA_KI)	// Key items party flag
 	music_effect(2)	// Quick fade out
 	pause(10)
 	stop_music
