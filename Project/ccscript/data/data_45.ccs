@@ -64,9 +64,9 @@ l_0xc8a805:
 	takemoney(0)
 	show_wallet
 	set(FLG_GLOBAL_MUSEUM_PAID)	// 768
+	cc_close_letterbox
 	goto_if_flag(FLG_WIN_GIEGU, data_55.l_0xc9992f)	// 0x49, 73
 	hotspot_off(1)
-	cc_close_letterbox
 	eob
 
 l_0xc8a82e:
@@ -184,9 +184,9 @@ l_0xc8abb0:
 	"@Use it in your Human Civilization class.  Ha ha ha!" wait
 	set(FLG_ITEM_HIEROGLYPH)	// 343
 	unset(FLG_TEMP_9)	// 10
+	cc_close_letterbox
 	goto_if_flag(FLG_FOUR_KOMORITA, data_55.l_0xc9992f)	// 0x8C, 140
 	set(FLG_SUMS_MUSEUM_PHONE_RING)	// 687
-	cc_close_letterbox
 	eob
 
 l_0xc8ac30:
@@ -231,9 +231,9 @@ l_0xc8ac6f:
 	wait_movement
 
 	set(FLG_ITEM_HIEROGLYPH)	// 343
+	cc_close_letterbox
 	goto_if_flag(FLG_FOUR_KOMORITA, data_55.l_0xc9992f)	// 0x8C, 140
 	set(FLG_SUMS_MUSEUM_PHONE_RING)	// 687
-	cc_close_letterbox
 	eob
 
 l_0xc8ad22:

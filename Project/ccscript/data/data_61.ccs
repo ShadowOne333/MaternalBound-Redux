@@ -293,6 +293,7 @@ l_0xef61cb:
 	pause(1)
 	npc_do_mc(688,635)	// 0x02B0, 0x027B
 	set(FLG_GPFT_MINIGEPPU_A_DISAPPEAR)	// 366
+	cc_close_letterbox
 	eob
 
 l_0xef61f3:

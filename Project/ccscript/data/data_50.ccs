@@ -886,11 +886,11 @@ l_0xc92be3:	// After defeating Starman DX at the Stonehenge base
 	set(FLG_WINS_CAPSULE_PEOPLE_APPEAR)	// 51
 	set(FLG_DSRT_SYOZI_DISAPPEAR)	// 55
 	set(FLG_WINS_ESCAPE_MOUSE_NG)	// 766
+	cc_close_letterbox
 	isset(FLG_TLPT_GUMI)	// 219
 	goto_if_false(data_55.l_0xc9992f)
 	set(FLG_DOSEI_APPLE_APPEAR)	// 538
 	music_resume
-	cc_close_letterbox
 	eob
 
 l_0xc92c70:	// Summers boat trip up to Kraken

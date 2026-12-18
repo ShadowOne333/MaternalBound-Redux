@@ -566,9 +566,9 @@ l_0xc821fe:
 	"@Please enter." pause(20)
 	"  You'll find an academic researcher inside." wait
 	set(FLG_GLOBAL_MUSEUM_PAID)	// 768
+	cc_close_letterbox
 	goto_if_flag(FLG_WIN_GIEGU, data_55.l_0xc9992f)	// 0x49, 73
 	hotspot_off(1)
-	cc_close_letterbox
 	eob
 
 l_0xc82250:
