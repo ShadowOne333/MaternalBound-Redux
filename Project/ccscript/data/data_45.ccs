@@ -103,6 +103,9 @@ l_0xc8a976:
 	counter(4)
 	call(data_36.l_0xc7dc7f)
 	goto_if_true(data_35.l_0xc7c6b6)
+	window_closeall	// Close menus
+	cc_open_letterbox
+	window_open(1)
 	goto(l_0xc8a997)
 
 l_0xc8a996:
@@ -255,9 +258,9 @@ l_0xc8ad22:
 l_0xc8ad69:
 	title(1, Fork)
 	goto_if_flag(FLG_WIN_GIEGU, l_0xc8ae72)	// 0x49, 73
+	cc_open_letterbox
 	goto_if_flag(FLG_FOUR_KOMORITA_APPEAR, l_0xc8ae3b)	// 0x3A, 58
 
-	cc_open_letterbox
 	"@...mumble, mumble..." next
 	"@Why would Mr. Spoon from the Fourside museum try to call me?" next
 	"@I bet he just wants to brag about something..." next

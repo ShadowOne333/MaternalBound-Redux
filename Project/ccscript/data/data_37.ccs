@@ -756,7 +756,7 @@ l_0xc7f54c:
 	eob
 
 l_0xc7f5ec:
-	cc_open_letterbox
+	//cc_open_letterbox	// Already opened in l_0xc7f34c
 	"@Yes..." pause(20) linebreak
 	"  Most intriguing..." next
 	"@Leave everything to us, and you get some rest." next

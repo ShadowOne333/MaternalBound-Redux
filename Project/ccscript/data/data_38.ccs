@@ -720,7 +720,7 @@ l_0xc80bf2:
 l_0xc80c31:
 	goto_if_flag(FLG_WIN_GIEGU, l_0xc81087)	// 0x0049, 73
 	goto_if_flag(FLG_TWSN_ITEM_TONCHIKI, l_0xc80e61)	// 0x0055, 85
-	goto_if_flag(FLG_POLA, data_33.l_0xc798bf)	// 0x000C, 12
+	goto_if_flag(FLG_POLA, mrjones_goodbye)	// 0x000C, 12
 	goto_if_flag(FLG_POLA_GRFD, data_33.l_0xc7970b)	// 0x000D, 13
 	goto_if_flag(FLG_TWSN_PAUL_UPSET, l_0xc80e03)	// 0x0076, 118
 	goto_if_flag(FLG_TWSN_PAUL, l_0xc80dd8)	// 0x0142, 322
@@ -758,6 +758,11 @@ l_0xc80dab:
 	cc_close_letterbox
 	eob
 
+mrjones_goodbye:	// l_0xc798bf only closes the letterbox when FLG_TEMP_0 is unset
+	goto_if_flag(FLG_TEMP_0, data_33.l_0xc798bf)	// 0x0001
+	cc_open_letterbox
+	goto(data_33.l_0xc798bf)
+
 l_0xc80dd8:
 	title(1, MrJones)
 	"@Now where did she go?" next
@@ -775,8 +780,8 @@ l_0xc80e03:
 	eob
 
 l_0xc80e61:
-	goto_if_flag(FLG_GLOBAL_POLA_KIDNAPPED, l_0xc80f1c)	// 0x0308, 776
 	cc_open_letterbox
+	goto_if_flag(FLG_GLOBAL_POLA_KIDNAPPED, l_0xc80f1c)	// 0x0308, 776
 
 	counter(1)
 	call(data_36.l_0xc7dc7f)
@@ -807,7 +812,7 @@ l_0xc80ef3:
 	eob
 
 l_0xc80f1c:
-	cc_open_letterbox
+	//cc_open_letterbox	// Already opened in l_0xc80e61
 
 	counter(1)
 	call(data_36.l_0xc7dc7f)

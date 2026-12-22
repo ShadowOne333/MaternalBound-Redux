@@ -1267,7 +1267,7 @@ l_0xc9329b:
 	}
 	set(FLG_SKRB_PU_TAKANOME)	// 691
 	if not flag FLG_KEY_ITEMS { take(4, HAWK_EYE) }	// 0xAF / 175 = Hawk eye
-	cc_close_letterbox
+	//cc_close_letterbox	// Already closed above, before the Hawk eye check
 	eob
 
 l_0xc932f6:

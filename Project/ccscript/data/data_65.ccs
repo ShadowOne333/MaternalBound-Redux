@@ -800,9 +800,9 @@ l_0xef952e:
 	title_paula(1)
 	goto_if_flag(FLG_WIN_CARPAINTER, l_0xef9737)	// 0x0044, 68
 	goto_if_flag(FLG_ITEM_FRANKLINBADGE, l_0xef970f)	// 0x0056, 86
+	cc_open_letterbox
 	goto_if_flag(FLG_TEMP_9, l_0xef95a3)	// 0x000A, 10
 
-	cc_open_letterbox
 	"@...Who?..." next
 	"@...Are you {name(1)}?" next
 	"@{name(1)}!  I'm so glad it's you." next
