@@ -526,6 +526,7 @@ l_0xc73a03:
 	eob
 
 l_0xc73ab9:
+	cc_open_letterbox
 	title(1, Lier)
 	"@You're being vain, {stat(8)}." next
 	"@Life is..." pause(20)

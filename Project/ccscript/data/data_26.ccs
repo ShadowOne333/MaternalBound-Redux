@@ -507,10 +507,10 @@ l_0xc6d695:
 
 l_0xc6d6a1:
 	title(1, Venus)
+	cc_open_letterbox
 	goto_if_flag(FLG_TEMP_9, l_0xc6d822)	// 0x0A, 10
 	goto_if_flag(FLG_ITEM_BANANA, l_0xc6d7b3)	// 0x5B, 91
 	goto_if_flag(FLG_FOUR_KOMORITA, l_0xc6d707)	// 0x8C, 140
-	cc_open_letterbox
 	"@Oh, you're just a little kid." next
 	"@I'm kinda busy right now to give you my autograph." next
 	"@Maybe next time, little " get_char_at_pos(1) result_is(2) goto_if_true(l_0xc6d702) "man." wait
@@ -523,7 +523,7 @@ l_0xc6d702:
 	eob
 
 l_0xc6d707:
-	cc_open_letterbox
+	//cc_open_letterbox	// Already opened in l_0xc6d6a1
 	"@Oh, you want an autograph?" next
 	"@Okay,| I'll give you my autograph on this banana peel..." next
 	pause(20)
@@ -553,7 +553,7 @@ l_0xc6d786:
 	eob
 
 l_0xc6d7b3:
-	cc_open_letterbox
+	//cc_open_letterbox	// Already opened in l_0xc6d6a1
 	goto_if_flag(FLG_FOUR_VENUS_ENCORE, l_0xc6d852)	// 0x02A8, 680
 	"@Oh, you again..." next
 	"@Look, I'm a little busy right now." next
