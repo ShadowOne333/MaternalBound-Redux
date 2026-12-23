@@ -43,7 +43,7 @@ l_0xc82945:
 	sound(SND_BOXTAKE)	// 116
 	load_registers
 	if flag FLG_KEY_ITEMS { give_menu_key_item(SHOW_TICKET) }
-	else { give_and_return_location(0, SHOW_TICKET) }	// Item 0xB2 / 178, Show ticket
+	else { load_registers give_and_return_location(0, SHOW_TICKET) }	// Item 0xB2 / 178, Show ticket
 	eob
 
 l_0xc82986:

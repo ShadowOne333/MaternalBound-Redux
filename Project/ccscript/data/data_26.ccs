@@ -659,7 +659,7 @@ l_0xc6da6d:
 	sound(SND_BOXTAKE)	// 116
 	load_registers
 	if flag FLG_KEY_ITEMS { give_menu_key_item(SHOW_TICKET) wait }
-	else { give_and_return_location(0, SHOW_TICKET) }	// 178, 0xB2
+	else { load_registers give_and_return_location(0, SHOW_TICKET) }	// 178, 0xB2
 	cc_close_letterbox
 	eob
 
