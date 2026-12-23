@@ -567,6 +567,7 @@ l_0xc6943a:
 	window_closeall
 	call(data_36.l_0xc7dde8)
 	call(data_36.l_0xc7de72)
+	cc_close_letterbox	// Opened by Escargo_Letterbox, which runs for every delivery
 	eob
 
 l_0xc694b9:
@@ -577,6 +578,7 @@ l_0xc694b9:
 	unset(FLG_DELIVERY_UNSOU_TAKOKESHI)	// 694
 	call(data_36.l_0xc7dde8)
 	call(data_36.l_0xc7de72)
+	cc_close_letterbox	// Opened by Escargo_Letterbox, which runs for every delivery
 	eob
 
 l_0xc694f4:
@@ -598,6 +600,7 @@ l_0xc694f4:
 	unset(FLG_GLOBAL_LOST_TAKANOME)	// 693
 	call(data_36.l_0xc7dde8)
 	call(data_36.l_0xc7de72)
+	cc_close_letterbox	// Opened by Escargo_Letterbox, which runs for every delivery
 	eob
 
 l_0xc69571:
@@ -608,6 +611,7 @@ l_0xc69571:
 	unset(FLG_DELIVERY_UNSOU_TAKANOME)	// 695
 	call(data_36.l_0xc7dde8)
 	call(data_36.l_0xc7de72)
+	cc_close_letterbox	// Opened by Escargo_Letterbox, which runs for every delivery
 	eob
 
 l_0xc695ac:
