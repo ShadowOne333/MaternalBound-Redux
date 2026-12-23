@@ -607,6 +607,7 @@ l_0xc5f4f4:
 	"@Argh!| *Gasp*" promptw
 	if flag FLG_KEY_ITEMS { give_menu_key_item(SOUND_STONE) }
 	else {
+		get_item_receiver(-1)	// Again, because the flag check above overwrote it
 		give_and_return_location(0, SOUND_STONE)
 		call(data_36.l_0xc7dcb6)
 	}

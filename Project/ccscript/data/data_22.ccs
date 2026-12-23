@@ -41,7 +41,7 @@ l_0xc66c15:
 	"@Sorry..." pause(15)
 	"  I really shouldn't inquire about a customer's private matters." promptw
 	if flag FLG_KEY_ITEMS { give_menu_key_item(PENCIL_ERASER) }
-	else { give_and_return_location(0, PENCIL_ERASER) }	// 0xB8, 184, Pencil eraser
+	else { get_item_receiver(-1) give_and_return_location(0, PENCIL_ERASER) }	// 0xB8, 184, Pencil eraser
 	sound(SND_BOXTAKE)	// 116
 	pause(60)
 	unset(FLG_GLOBAL_LOST_TAKOKESHI)	// 692
@@ -65,7 +65,7 @@ l_0xc66cc1:
 	"@Sorry." pause(20)
 	"  I'm not supposed to inquire about a customer's private matters." promptw
 	if flag FLG_KEY_ITEMS { give_menu_key_item(HAWK_EYE) }
-	else { give_and_return_location(0, HAWK_EYE) }	// 0xAF, 175, Hawk eye
+	else { get_item_receiver(-1) give_and_return_location(0, HAWK_EYE) }	// 0xAF, 175, Hawk eye
 	sound(SND_BOXTAKE)	// 116
 	pause(60)
 	unset(FLG_GLOBAL_LOST_TAKANOME)	// 693

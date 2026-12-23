@@ -319,6 +319,7 @@ l_0xc732e1:
 	"  Ha ha ha." next
 	if flag FLG_KEY_ITEMS { give_menu_key_item(TOWN_MAP) }
 	else {
+		get_item_receiver(-1)	// Again, because the flag check above overwrote it
 		give_and_return_location(0, TOWN_MAP)	// 0xCA, 202, Town map
 		call(data_36.l_0xc7dccf)
 	}
