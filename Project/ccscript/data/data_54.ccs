@@ -170,6 +170,10 @@ l_0xc980c1:
 	// Check if party has Franklin badge
 	hasitem(-1, FRANKLIN_BADGE)	// 0xFF, 0x01
 	goto_if_true(l_0xc9817a)
+
+	// This runs if Ness confronts Carpainter without the Badge (Warp next to the cow)
+	pause(145)	// Added so the letterbox closes alongside regaining control of Ness
+	cc_close_letterbox
 	eob
 
 l_0xc98148:
