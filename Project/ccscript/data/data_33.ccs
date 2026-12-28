@@ -1224,7 +1224,7 @@ l_0xc79796:
 	pause(10)
 
 l_0xc798bf:
-	cc_open_letterbox
+	// The letterbox is already open here, both callers open it
 	window_open(1)
 	title(1, MrJones)
 	"@Goodbye, {name(2)}." pause(20) linebreak
