@@ -1224,6 +1224,7 @@ l_0xc79796:
 	pause(10)
 
 l_0xc798bf:
+	cc_open_letterbox
 	window_open(1)
 	title(1, MrJones)
 	"@Goodbye, {name(2)}." pause(20) linebreak
@@ -1237,6 +1238,7 @@ l_0xc798bf:
 
 l_0xc798f7:
 	npc_do_mc(217,43)	// 0x00D9, 0x002B
+	cc_close_letterbox
 	eob
 
 l_0xc798fe:
