@@ -8,6 +8,7 @@ import "../definitions/flags.ccs"
 import "../definitions/items.ccs"
 import "../essential/asm65816.ccs"
 import "../essential/ASMRef.ccs"
+import "../essential/cc_effects.ccs"
 import "../essential/commands.ccs"
 import "../essential/stdext.ccs"
 import "../redux/window_titles.ccs"
@@ -288,6 +289,7 @@ l_0xc64c52:
 	window_closeall
 	call(data_36.l_0xc7dde8)
 	call(data_21.l_0xc659c8)
+	cc_close_letterbox	// Opened by Escargo_Letterbox, which runs for every delivery
 	eob
 
 l_0xc64c60:

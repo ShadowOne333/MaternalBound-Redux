@@ -5,6 +5,7 @@
  */
 
 import "../definitions/flags.ccs"
+import "../essential/cc_effects.ccs"
 import "../essential/commands.ccs"
 import "../essential/stdext.ccs"
 
@@ -91,6 +92,7 @@ l_0xc5d8da:
 	window_closeall
 	call(data_36.l_0xc7dde8)
 	call(data_21.l_0xc659c8)
+	cc_close_letterbox	// Opened by Escargo_Letterbox, which runs for every delivery
 	eob
 
 l_0xc5d8fb:
@@ -102,6 +104,7 @@ l_0xc5d905:
 	window_closeall
 	call(data_36.l_0xc7dde8)
 	call(data_21.l_0xc659c8)
+	cc_close_letterbox	// Opened by Escargo_Letterbox, which runs for every delivery
 	eob
 
 l_0xc5d917:
