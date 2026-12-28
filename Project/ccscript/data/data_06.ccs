@@ -86,6 +86,7 @@ l_0xc5762c:
 
 	if flag FLG_KEY_ITEMS { store_registers_shared give_menu_key_item(TOWER_KEY) }
 	else {
+		get_item_receiver(-1)	// Again, because the flag check above overwrote it
 		give_and_return_location(0, TOWER_KEY)	// 0x00, 0xC0, 192
 		store_registers_shared
 		call(data_36.l_0xc7dcb6)

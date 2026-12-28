@@ -650,6 +650,7 @@ l_0xc7a542:
 l_0xc7a63e:
 	if flag FLG_KEY_ITEMS { give_menu_key_item(ZOMBIE_PAPER) }
 	else {
+		get_item_receiver(-1)	// Again, because the flag check above overwrote it
 		give_and_return_location(0, ZOMBIE_PAPER)	// 0x00, 0xAE, 174
 		call(data_36.l_0xc7dcb6)
 	}
