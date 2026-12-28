@@ -1,0 +1,23 @@
+// Smoother walking and running
+// by CJ (EarthBound Companion)
+//
+// The SNES can only scroll by whole pixels. Walking moves 1.375 pixels per frame, so the
+// screen moves 1,1,2,1,1,2,1,2 pixels, which is the uneven "stutter step" of the original game.
+// Speeds that land on an even pattern look much smoother:
+//
+//                       before             after
+//   Walk, straight      1.375  (uneven)    1.333  (1,1,2 repeating)
+//   Walk, diagonal      0.972  (skips)     1      (1 every frame)
+//   Run,  straight      2.063  (skips)     1.998  (2 every frame, one 1 every ~8 seconds)
+//   Run,  diagonal      1.457  (uneven)    1.5    (1,2 repeating)
+//
+// Run speed isn't set here: the game multiplies the walking speed by 1.5 (run button and Skip sandwich).
+
+import "../essential/asm65816.ccs"
+
+define WALK_CARDINAL_SPEED	= long 0x015556	// 0x016000
+define WALK_DIAGONAL_SPEED	= long 0x010000	// 0x00F8E6
+
+// Walking styles 0 to 2 share the normal walking speed
+ROM[0xC3E0BC] = { WALK_CARDINAL_SPEED WALK_CARDINAL_SPEED WALK_CARDINAL_SPEED }
+ROM[0xC3E0F4] = { WALK_DIAGONAL_SPEED WALK_DIAGONAL_SPEED WALK_DIAGONAL_SPEED }
