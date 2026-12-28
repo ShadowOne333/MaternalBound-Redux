@@ -172,10 +172,11 @@ Rope_Camera_Pan: {	// 898
 /* C33507 */	m_set_anim(-1)
 /* C33509 */	m_ontick(0xC48C2B)
 /* C33515 */	m_set_speed(144)
+/* C3351B */	m_set_var5(1)	// Arrival distance. Without it the walk never ends and the camera shakes by 1px
 /* C3351F */	m_set_var6(5032)
 /* C33523 */	m_set_var7(320)
 /* C33527 */	m_walk_to_dest
-/* C33532 */	m_destroy_self
+		m_halt	// Hold the camera still, data_43.l_0xc8824a deletes sprite 440 later on
 }
 //------------------------------------
 // Hijack the original Script 161 to remove the m_add_ypos(-128) for the Sky Walker sprite
